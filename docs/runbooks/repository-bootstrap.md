@@ -22,7 +22,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "gardusi-gustavo/game-sudoku",
+  "repository": "organization-oss/game-sudoku",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
